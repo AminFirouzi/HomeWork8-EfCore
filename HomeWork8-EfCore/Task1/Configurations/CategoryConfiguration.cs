@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using Task1.Entities;
 
-namespace BookstoreEFCore.Configurations
+namespace Task1.Configurations
 {
     public class CategoryConfiguration : IEntityTypeConfiguration<Category>
     {
